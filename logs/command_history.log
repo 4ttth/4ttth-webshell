@@ -1,0 +1,159 @@
+2025-10-13 17:33:01 | 127.0.0.1 | jdelacruz |  | 
+2025-10-13 17:33:19 | 127.0.0.1 | jdelacruz |  | 
+2025-10-13 17:33:36 | 127.0.0.1 | jdelacruz |  | 
+2025-10-13 17:34:56 | 127.0.0.1 | jdelacruz |  | 
+2025-10-13 17:34:57 | 127.0.0.1 | jdelacruz |  | 
+2025-10-13 17:34:57 | 127.0.0.1 | jdelacruz |  | 
+2025-10-13 17:35:14 | 127.0.0.1 | jdelacruz | /home/jdelacruz | 
+2025-10-13 17:35:16 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | 
+2025-10-13 17:35:41 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | 
+2025-10-13 17:38:55 | 127.0.0.1 | jdelacruz | /home/jdelacruz | ls
+2025-10-13 17:39:03 | 127.0.0.1 | jdelacruz | /home/jdelacruz | sudo hello
+2025-10-13 17:39:06 | 127.0.0.1 | jdelacruz | /home/jdelacruz | iloveshroud123
+2025-10-13 17:40:03 | 127.0.0.1 | acsampang | /home/acsampang | hi
+2025-10-13 17:40:16 | 127.0.0.1 | acsampang | /home/acsampang | hi
+2025-10-13 17:40:20 | 127.0.0.1 | acsampang | /home/acsampang | hbd
+2025-10-13 17:40:25 | 127.0.0.1 | acsampang | /home/acsampang | 123
+2025-10-13 17:40:41 | 127.0.0.1 | acsampang | /home/acsampang | echo "ehello"
+2025-10-13 18:10:52 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | sdkls
+2025-10-13 18:10:53 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | ls
+2025-10-13 18:10:54 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | aksdad
+2025-10-13 18:12:23 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls
+2025-10-13 18:12:24 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls /
+2025-10-13 18:12:27 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls /hoieme/
+2025-10-13 18:13:07 | 127.0.0.1 | sseccatoor | /home/sseccatoor | cut -d: -f1 /etc/passwd
+2025-10-13 18:13:17 | 127.0.0.1 | sseccatoor | /home/sseccatoor | getent passwd
+2025-10-13 18:13:25 | 127.0.0.1 | sseccatoor | /home/sseccatoor | getent
+2025-10-13 18:13:28 | 127.0.0.1 | sseccatoor | /home/sseccatoor | getendt --help
+2025-10-13 18:13:39 | 127.0.0.1 | sseccatoor | /home/sseccatoor | cat /etc/passwd
+2025-10-13 18:14:24 | 127.0.0.1 | sseccatoor | /home/sseccatoor | who
+2025-10-13 18:14:39 | 127.0.0.1 | awslchau | /home/awslchau | who
+2025-10-13 18:15:10 | 127.0.0.1 | sseccatoor | /home/sseccatoor | users
+2025-10-13 18:15:22 | 127.0.0.1 | awslchau | /home/awslchau | users -h
+2025-10-13 18:15:26 | 127.0.0.1 | awslchau | /home/awslchau | [A[D=-[Celp
+2025-10-13 18:17:30 | 127.0.0.1 | sseccatoor | /home/sseccatoor | w
+2025-10-13 18:17:45 | 127.0.0.1 | sseccatoor | /home/sseccatoor | users
+2025-10-13 18:18:04 | 127.0.0.1 | sseccatoor | /home/sseccatoor | last
+2025-10-13 18:18:45 | 127.0.0.1 | sseccatoor | /home/sseccatoor | finger
+2025-10-13 18:18:57 | 127.0.0.1 | sseccatoor | /home/sseccatoor | cat /etc/passwd
+2025-10-13 18:19:07 | 127.0.0.1 | sseccatoor | /home/sseccatoor | cat /etc/shaadows
+2025-10-13 18:19:40 | 127.0.0.1 | sseccatoor | /home/sseccatoor | cut /etc/shawdow
+2025-10-13 18:19:43 | 127.0.0.1 | sseccatoor | /home/sseccatoor | cut --help
+2025-10-13 18:21:42 | 127.0.0.1 | sseccatoor | /home/sseccatoor | cat ../etc//..
+2025-10-13 18:21:48 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ccat ../../../etc/passwd
+2025-10-13 18:23:24 | 127.0.0.1 | awslchau | /home/awslchau | ls
+2025-10-13 18:23:25 | 127.0.0.1 | awslchau | /home/awslchau | ls /
+2025-10-13 18:23:28 | 127.0.0.1 | awslchau | /home/awslchau | ls /home/
+2025-10-13 18:23:35 | 127.0.0.1 | awslchau | /home/awslchau | lcat /usetc/passwd
+2025-10-13 18:23:58 | 127.0.0.1 | awslchau | /home/awslchau | cat ../.../../../../../../../passetc/passwd
+2025-10-13 18:24:29 | 127.0.0.1 | awslchau | /home/awslchau | ls /home/psl
+2025-10-13 18:27:48 | 127.0.0.1 | awslchau | /home/awslchau | ls
+2025-10-13 18:27:50 | 127.0.0.1 | awslchau | /home/awslchau | ls /home/
+2025-10-13 18:27:54 | 127.0.0.1 | awslchau | /home/awslchau | ls /
+2025-10-13 18:27:56 | 127.0.0.1 | awslchau | /home/awslchau | ls
+2025-10-13 18:29:11 | 127.0.0.1 | awslchau | /home/awslchau | ls
+2025-10-13 18:29:12 | 127.0.0.1 | awslchau | /home/awslchau | ls /home/
+2025-10-13 18:29:16 | 127.0.0.1 | awslchau | /home/awslchau | cat /etc/passwd
+2025-10-13 18:29:21 | 127.0.0.1 | awslchau | /home/awslchau | [A[1;5D[1;5D[D.../../../..
+2025-10-13 18:33:29 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls /home/
+2025-10-13 18:33:34 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls / /
+2025-10-13 18:33:40 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls .mkdir hello
+2025-10-13 18:33:42 | 127.0.0.1 | sseccatoor | /home/sseccatoor | cd hello
+2025-10-13 18:33:42 | 127.0.0.1 | sseccatoor | /home/sseccatoor/hello | ls
+2025-10-13 18:33:46 | 127.0.0.1 | sseccatoor | /home/sseccatoor/hello | ls ../../home/
+2025-10-13 18:33:49 | 127.0.0.1 | sseccatoor | /home/sseccatoor/hello | ls cat /etc/passwd
+2025-10-13 18:34:07 | 127.0.0.1 | sseccatoor | /home/sseccatoor/hello | catwho
+2025-10-13 18:34:08 | 127.0.0.1 | sseccatoor | /home/sseccatoor/hello | users
+2025-10-13 18:35:12 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls /home/
+2025-10-13 18:36:38 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls  /home/
+2025-10-13 18:36:41 | 127.0.0.1 | sseccatoor | /home/sseccatoor | cd ls
+2025-10-13 18:36:45 | 127.0.0.1 | sseccatoor | /home/sseccatoor/ls | cd /ls /etc/
+2025-10-13 18:36:52 | 127.0.0.1 | sseccatoor | /home/sseccatoor/ls//ls /etc | ls cat /etc/os-release
+2025-10-13 18:37:01 | 127.0.0.1 | sseccatoor | /home/sseccatoor/ls//ls /etc | lusers
+2025-10-13 18:37:01 | 127.0.0.1 | sseccatoor | /home/sseccatoor/ls//ls /etc | who
+2025-10-13 18:39:40 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls /home/h
+2025-10-13 18:40:06 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls /cat /etc/passwd/
+2025-10-13 18:40:07 | 127.0.0.1 | sseccatoor | /home/sseccatoor | help
+2025-10-13 18:40:57 | 127.0.0.1 | sseccatoor | /home/sseccatoor | vi /etc/sysconfig/network
+2025-10-13 18:41:04 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [B[B[B:qa
+2025-10-13 18:41:07 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [A[H[C[Cnano
+2025-10-13 18:41:17 | 127.0.0.1 | sseccatoor | /home/sseccatoor | vi ls
+2025-10-13 18:41:26 | 127.0.0.1 | sseccatoor | /home/sseccatoor | vcp hellomv hello hello.txt
+2025-10-13 18:41:28 | 127.0.0.1 | sseccatoor | /home/sseccatoor | vi hello.txt
+2025-10-13 18:41:38 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [B[A[Csds
+2025-10-13 18:41:40 | 127.0.0.1 | sseccatoor | /home/sseccatoor | :qa
+2025-10-13 18:41:41 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls
+2025-10-13 18:41:44 | 127.0.0.1 | sseccatoor | /home/sseccatoor | vi ./h
+2025-10-13 18:41:49 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [C
+2025-10-13 18:41:50 | 127.0.0.1 | sseccatoor | /home/sseccatoor | :qa
+2025-10-13 18:41:52 | 127.0.0.1 | sseccatoor | /home/sseccatoor | nano ./h
+2025-10-13 18:43:44 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls /home/
+2025-10-13 18:43:47 | 127.0.0.1 | sseccatoor | /home/sseccatoor | nano
+2025-10-13 18:46:31 | 127.0.0.1 | sseccatoor | /home/sseccatoor | nano
+2025-10-13 18:46:36 | 127.0.0.1 | sseccatoor | /home/sseccatoor | xnvi
+2025-10-13 18:46:39 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [I[2;2R[3;1R[>0;276;0c]10;rgb:ffff/ffff/ffff\]11;rgb:0000/0000/0000\[?12;2$y:qa
+2025-10-13 18:46:40 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls
+2025-10-13 18:46:43 | 127.0.0.1 | sseccatoor | /home/sseccatoor | navi he
+2025-10-13 18:46:48 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [I[2;2R[3;1R[>0;276;0c]10;rgb:ffff/ffff/ffff\]11;rgb:0000/0000/0000\OBOB:qa
+2025-10-13 18:46:55 | 127.0.0.1 | sseccatoor | /home/sseccatoor | rm hm	di	h
+2025-10-13 18:46:59 | 127.0.0.1 | sseccatoor | /home/sseccatoor | touch hello.txt
+2025-10-13 18:47:01 | 127.0.0.1 | sseccatoor | /home/sseccatoor | vi h
+2025-10-13 18:47:05 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [I[2;2R[3;1R[>0;276;0c]10;rgb:ffff/ffff/ffff\]11;rgb:0000/0000/0000\OBOAhell:w
+2025-10-13 18:47:13 | 127.0.0.1 | sseccatoor | /home/sseccatoor | s;eHello from Vim!:
+2025-10-13 18:47:15 | 127.0.0.1 | sseccatoor | /home/sseccatoor | :qa
+2025-10-13 18:47:19 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ;
+2025-10-13 18:47:25 | 127.0.0.1 | sseccatoor | /home/sseccatoor | :qa
+2025-10-13 18:47:27 | 127.0.0.1 | sseccatoor | /home/sseccatoor | :s
+2025-10-13 18:47:29 | 127.0.0.1 | sseccatoor | /home/sseccatoor | :wx
+2025-10-13 18:47:30 | 127.0.0.1 | sseccatoor | /home/sseccatoor | 
+2025-10-13 18:47:34 | 127.0.0.1 | sseccatoor | /home/sseccatoor | :wq
+2025-10-13 18:47:36 | 127.0.0.1 | sseccatoor | /home/sseccatoor | 
+2025-10-13 18:47:37 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ;
+2025-10-13 18:47:39 | 127.0.0.1 | sseccatoor | /home/sseccatoor | 
+2025-10-13 18:47:40 | 127.0.0.1 | sseccatoor | /home/sseccatoor | :q!
+2025-10-13 18:47:43 | 127.0.0.1 | sseccatoor | /home/sseccatoor | cat he
+2025-10-13 18:47:46 | 127.0.0.1 | sseccatoor | /home/sseccatoor | cat /etc/shad
+2025-10-13 18:48:13 | 127.0.0.1 | sseccatoor | /home/sseccatoor | su -
+2025-10-13 18:48:15 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ;
+2025-10-13 18:49:14 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [200~echo "\033[1;31m Hello"[201~
+2025-10-13 18:50:29 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [200~echo "\033[1;31m Hello\033[1;31m"[201~
+2025-10-13 18:50:56 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [200~echo -e "\033[31mThis text is red.\033[0m"[201~
+2025-10-13 18:51:12 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [A[1;5D[1;5D[1;5D[1;5D[1;5D[1;5D[1;5D[D[D
+2025-10-13 18:51:14 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [A[A
+2025-10-13 18:51:27 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [A
+2025-10-13 18:51:31 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [200~echo -e "\033[1;32;43mBold green text on yellow background.\033[0m"[201~
+2025-10-13 18:51:41 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [A[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[B[A[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[C[D
+2025-10-13 18:56:00 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls /home/
+2025-10-13 18:56:11 | 127.0.0.1 | sseccatoor | /home/sseccatoor | hostname ctl
+2025-10-13 18:56:18 | 127.0.0.1 | sseccatoor | /home/sseccatoor | su - sswebshelld
+2025-10-13 18:56:21 | 127.0.0.1 | sseccatoor | /home/sseccatoor | iloveshroud123
+2025-10-13 18:56:22 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls
+2025-10-13 18:56:25 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls /home/
+2025-10-13 18:56:33 | 127.0.0.1 | sseccatoor | /home/sseccatoor | eexit
+2025-10-13 18:56:39 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [A
+2025-10-13 18:56:41 | 127.0.0.1 | sseccatoor | /home/sseccatoor | iloveshroud123
+2025-10-13 18:56:44 | 127.0.0.1 | sseccatoor | /home/sseccatoor | [A
+2025-10-13 18:56:47 | 127.0.0.1 | sseccatoor | /home/sseccatoor | lsexit
+2025-10-13 18:56:49 | 127.0.0.1 | sseccatoor | /home/sseccatoor | ls /home/
+2025-10-13 19:02:10 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | ls /home/
+2025-10-13 19:13:51 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | su - /webshelld
+2025-10-13 19:13:55 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | iloveshroud123
+2025-10-13 19:14:00 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | ls /home/
+2025-10-13 19:14:16 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | car /t /etc/passwd
+2025-10-13 19:14:39 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | cat  /etc/shadow
+2025-10-13 19:14:54 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | /csu -☹☹️
+2025-10-13 19:15:04 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | exho cho 😔☹☹️☹☹️☹☹️☹☹️
+2025-10-13 19:15:33 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | systemctl hourtail -f log/opts/webshell/logs,9/command_logs.log
+2025-10-13 19:15:40 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | la /opt/webshell/logs
+2025-10-13 19:15:47 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | ls /opt/webshell/logs
+2025-10-13 19:16:07 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | tail -f /opt/webshell/logs/,9command_history.log
+2025-10-13 19:16:43 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | Ctr^C
+2025-10-13 19:16:48 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | ^C
+2025-10-13 19:18:00 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | free
+2025-10-14 01:38:30 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | su - webshelld
+2025-10-14 01:38:34 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | iloveshroud123
+2025-10-14 01:38:37 | 127.0.0.1 | fvolpindo1 | /home/fvolpindo1 | ls /home
+2025-10-15 14:44:06 | 127.0.0.1 | jdelacruz | /home/jdelacruz | su - shewebshelld
+2025-10-15 14:44:08 | 127.0.0.1 | jdelacruz | /home/jdelacruz | iloveshroud123
+2025-10-15 14:44:10 | 127.0.0.1 | jdelacruz | /home/jdelacruz | ls /home/
+2025-10-15 14:44:13 | 127.0.0.1 | jdelacruz | /home/jdelacruz | ls /home
